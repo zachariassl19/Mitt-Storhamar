@@ -73,3 +73,23 @@ export function travelRegistrationStatus(
   if (!record?.completed || record.attendanceActual !== 'attended') return null
   return trips.some((trip) => trip.gameId === gameId) ? 'saved' : 'missing'
 }
+
+/** Scores are stored in official home-away order, never supporter order. */
+export function storhamarResult(game: Game) {
+  const home = game.homeTeam === 'Storhamar'
+  if (!home && game.awayTeam !== 'Storhamar') return null
+  if (typeof game.homeScore !== 'number' || typeof game.awayScore !== 'number') return null
+  const goalsFor = home ? game.homeScore : game.awayScore
+  const goalsAgainst = home ? game.awayScore : game.homeScore
+  const win = goalsFor > goalsAgainst
+  const tie = goalsFor === goalsAgainst
+  const extra = game.decisionType === 'OT' || game.decisionType === 'SO'
+  const known = extra || game.decisionType === 'REG' || Math.abs(goalsFor - goalsAgainst) > 1
+  const points = game.competition !== 'EHL' || tie || !known ? null : win ? (extra ? 2 : 3) : (extra ? 1 : 0)
+  const suffix = game.decisionType === 'OT' ? ' etter OT' : game.decisionType === 'SO' ? ' etter straffer' : ''
+  return {
+    goalsFor, goalsAgainst, points,
+    tone: tie ? 'unknown' : win ? 'win' : extra ? 'extra-loss' : known ? 'loss' : 'unknown',
+    label: tie ? 'Uavgjort' : (win ? 'Seier' : 'Tap') + suffix + (!known ? ' · avgjørelse ukjent' : ''),
+  }
+}
