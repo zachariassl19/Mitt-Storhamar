@@ -51,8 +51,7 @@ const rows: GameRow[] = [
   ['2026-10-17T16:00:00+02:00', 'EHL', 'Storhamar', 'Stjernen', 'CC Amfi', 'Hamar', 3, 2, 'REG'],
   ['2026-10-20T18:30:00+02:00', 'EHL', 'Ringerike', 'Storhamar', 'Schjongshallen', 'Hønefoss', 0, 5, 'REG'],
   ['2026-10-24T16:00:00+02:00', 'EHL', 'Lillehammer', 'Storhamar', 'Håkons Hall', 'Lillehammer', 0, 6, 'REG', 'Håkons Hall'],
-  // Resultat fra klubbens oversikt; klokkeslett og arena må fortsatt bekreftes.
-  ['2026-10-27T12:00:00+01:00', 'EHL', 'Narvik', 'Storhamar', 'Nordkraft Arena', 'Narvik', 4, 2, 'REG', 'Klokkeslett ikke bekreftet'],
+  ['2026-10-27T18:30:00+01:00', 'EHL', 'Narvik', 'Storhamar', 'Nordkraft Arena', 'Narvik', 4, 2, 'REG'],
   ['2026-10-29T19:00:00+01:00', 'EHL', 'Storhamar', 'Nidaros', 'CC Amfi', 'Hamar', 5, 2, 'REG'],
   ['2026-10-31T16:00:00+01:00', 'EHL', 'Stjernen', 'Storhamar', 'Stjernehallen', 'Fredrikstad', 1, 2, 'OT'],
   ['2026-11-12T19:30:00+01:00', 'EHL', 'Storhamar', 'Narvik', 'CC Amfi', 'Hamar', 6, 2, 'REG'],
