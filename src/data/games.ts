@@ -62,7 +62,7 @@ const rows: GameRow[] = [
   ['2026-11-28T16:00:00+01:00', 'EHL', 'Storhamar', 'Nidaros', 'CC Amfi', 'Hamar', 4, 1, 'REG'],
   ['2026-12-03T18:30:00+01:00', 'EHL', 'Lillehammer', 'Storhamar', 'Eidsiva Arena', 'Lillehammer', 2, 0, 'REG'],
   ['2026-12-05T16:00:00+01:00', 'EHL', 'Storhamar', 'Stjernen', 'CC Amfi', 'Hamar', 2, 0, 'REG'],
-  ['2026-12-19T16:00:00+01:00', 'EHL', 'Storhamar', 'Narvik', 'CC Amfi', 'Hamar'],
+  ['2026-12-19T16:00:00+01:00', 'EHL', 'Storhamar', 'Narvik', 'CC Amfi', 'Hamar', 7, 2, 'REG'],
   ['2026-12-28T19:00:00+01:00', 'EHL', 'Frisk Asker', 'Storhamar', 'Varner Arena', 'Asker'],
   ['2026-12-30T19:00:00+01:00', 'EHL', 'Storhamar', 'Vålerenga', 'CC Amfi', 'Hamar'],
   ['2027-01-07T18:30:00+01:00', 'EHL', 'Nidaros', 'Storhamar', 'Leangen Arena', 'Trondheim'],
